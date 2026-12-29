@@ -6,6 +6,11 @@ license = "MIT"
 description = "Computational fluid dynamics in Rust: Navier-Stokes, Euler, Lattice Boltzmann (D2Q9), vortex methods, and agent flow dynamics"
 repository = "https://github.com/SuperInstance/lau-fluid-dynamics"
 
+homepage = "https://github.com/SuperInstance/lau-fluid-dynamics"
+documentation = "https://docs.rs/lau-fluid-dynamics"
+readme = "README.md"
+keywords = ["lau", "fluid", "dynamics", "mathematics", "rust"]
+categories = ["mathematics", "science"]
 [dependencies]
 nalgebra = { version = "0.33", features = ["serde-serialize"] }
 serde = { version = "1", features = ["derive"] }
